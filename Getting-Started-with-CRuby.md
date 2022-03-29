@@ -1,3 +1,8 @@
+wasi-vfs provides a language and host-agnostic virtual filesystem layer for WASI.
+
+This page describes how to utilize it with Ruby language.
+
+
 
 ## Example: Pack standard library and your application
 
