@@ -6,7 +6,7 @@ This page describes how to utilize it with Ruby language.
 
 ## Example: Pack standard library and your application
 
-The prebuilt Ruby release is distributed in [kateinoigakukun/ruby.wasm](https://github.com/kateinoigakukun/ruby.wasm/releases) and it links `libwasi_vfs.a`, so you can pack files without re-building the Ruby.
+The prebuilt Ruby release is distributed in [ruby.wasm](https://github.com/kateinoigakukun/ruby.wasm/releases) and it links `libwasi_vfs.a`, so you can pack files without re-building the Ruby.
 
 ```console
 # Download a prebuilt Ruby release
