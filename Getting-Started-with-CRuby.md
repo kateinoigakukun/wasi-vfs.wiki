@@ -6,11 +6,11 @@ This page describes how to utilize it with Ruby language.
 
 ## Example: Pack standard library and your application
 
-The prebuilt Ruby release is distributed in [ruby.wasm](https://github.com/kateinoigakukun/ruby.wasm/releases) and it links `libwasi_vfs.a`, so you can pack files without re-building the Ruby.
+The prebuilt Ruby release is distributed in [ruby.wasm](https://github.com/ruby/ruby.wasm/releases) and it links `libwasi_vfs.a`, so you can pack files without re-building the Ruby.
 
 ```console
 # Download a prebuilt Ruby release
-$ curl -LO https://github.com/kateinoigakukun/ruby.wasm/releases/download/2022-03-28-a/ruby-head-wasm32-unknown-wasi-full.tar.gz
+$ curl -LO https://github.com/ruby/ruby.wasm/releases/download/2022-03-28-a/ruby-head-wasm32-unknown-wasi-full.tar.gz
 $ tar xfz ruby-head-wasm32-unknown-wasi-full.tar.gz
 
 # Extract ruby binary not to pack itself
